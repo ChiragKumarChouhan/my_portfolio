@@ -517,7 +517,7 @@ const chiragKnowledge = {
 
   github:
     "Chirag uses Git and GitHub for version control, storing projects and collaborating with code.",
-
+  portfolio: "This is the portfolio of chirag kumar .",
   frontend:
     "Chirag is interested in frontend development and works with HTML, CSS, JavaScript, React and Tailwind CSS.",
 
